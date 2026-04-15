@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Oscilloscope.Core/Oscilloscope.Core.csproj" Id="fae5cb72-9c17-45c8-b4a7-4fba566f6312" />
+  <Project Path="Oscilloscope/Oscilloscope.csproj" />
+</Solution>
