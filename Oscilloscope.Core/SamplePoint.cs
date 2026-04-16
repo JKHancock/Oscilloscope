@@ -6,8 +6,10 @@ namespace Oscilloscope.Core
     [StructLayout(LayoutKind.Sequential, Pack = 8)]
     public struct SamplePoint
     {
-        public long Time;  // 8 字节
-        public long Value; // 8 字节
+        public const int Size = 16; // sizeof(long) * 2
+
+        public long Time;  // 绝对时间 (ns)
+        public long Value; // 原始采样值
 
         // 可以在这里加一个构造函数，方便初始化
         public SamplePoint(long time, long value)

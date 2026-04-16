@@ -11,6 +11,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Oscilloscope.Core\Oscilloscope.Core.csproj" />
+    <ProjectReference Include="..\Oscilloscope.Transport\Oscilloscope.Transport.csproj" />
   </ItemGroup>
 
   <ItemGroup>

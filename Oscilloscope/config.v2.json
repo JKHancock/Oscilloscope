@@ -1,0 +1,46 @@
+{
+  "TargetFrameRate": 60.0,
+  "RecordingSampleCount": 10000000000,
+  "RenderPipe": {
+    "TotalVramBudgetBytes": 536870912,
+    "PcieEffectiveBandwidthBps": 8589934592
+  },
+  "Channels": [
+    {
+      "Name": "CH1",
+      "Transport": "Mock",
+      "TransportBandwidth": 1000000000,
+      "SampleBytes": 16,
+      "DeclaredSampleRate": 1000000000
+    },
+    {
+      "Name": "CH2",
+      "Transport": "Usb",
+      "TransportBandwidth": 480000000,
+      "SampleBytes": 16,
+      "DeclaredSampleRate": 500000000
+    }
+  ],
+  "Profile": {
+    "XAxis": {
+      "Digits": 3,
+      "Min": 1,
+      "Max": 500000000,
+      "Scales": [
+        { "Symbol": "ns", "Factor": 1 },
+        { "Symbol": "μs", "Factor": 1000 },
+        { "Symbol": "ms", "Factor": 1000000 },
+        { "Symbol": "s",  "Factor": 1000000000 }
+      ]
+    },
+    "YAxis": {
+      "Digits": 2,
+      "Min": 10,
+      "Max": 5000,
+      "Scales": [
+        { "Symbol": "mV", "Factor": 1 },
+        { "Symbol": "V",  "Factor": 1000 }
+      ]
+    }
+  }
+}
