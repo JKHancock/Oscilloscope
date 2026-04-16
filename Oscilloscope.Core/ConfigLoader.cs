@@ -25,8 +25,26 @@ namespace Oscilloscope.Core
         {
             return new ScopeConfig
             {
-                XAxis = new AxisConfig { Unit = "s", Factor = 1_000_000_000, Digits = 3, StepTable = new long[] { 1000, 2000, 5000, 10000 } },
-                YAxis = new AxisConfig { Unit = "V", Factor = 1000, Digits = 2, StepTable = new long[] { 100, 200, 500, 1000 } }
+                XAxis = new AxisConfig
+                {
+                    Digits = 3, Min = 1000, Max = 500000000,
+                    Scales = new List<UnitScale>
+                    {
+                        new() { Symbol = "ns", Factor = 1 },
+                        new() { Symbol = "μs", Factor = 1000 },
+                        new() { Symbol = "ms", Factor = 1000000 },
+                        new() { Symbol = "s",  Factor = 1000000000 }
+                    }
+                },
+                YAxis = new AxisConfig
+                {
+                    Digits = 2, Min = 10, Max = 5000,
+                    Scales = new List<UnitScale>
+                    {
+                        new() { Symbol = "mV", Factor = 1 },
+                        new() { Symbol = "V",  Factor = 1000 }
+                    }
+                }
             };
         }
     }
